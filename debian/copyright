@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: quadrf-mimo
-Source: https://github.com/radioroy/quadrf-mimo
+Source: https://github.com/ScaleRF/quadrf-mimo
 
 Files: *
 Copyright: 2026 Roy C. Gross

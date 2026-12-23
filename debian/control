@@ -8,7 +8,7 @@ Build-Depends:
  pkgconf | pkg-config
 Standards-Version: 4.7.2
 Rules-Requires-Root: no
-Homepage: https://github.com/radioroy/quadrf-mimo
+Homepage: https://github.com/ScaleRF/quadrf-mimo
 
 Package: quadrf-mimo
 Architecture: arm64
